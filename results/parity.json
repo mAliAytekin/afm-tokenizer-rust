@@ -1,0 +1,19 @@
+{
+  "python_train_seconds": 1.7401817089994438,
+  "corpus.txt": "94ca61621e9acae4dd58d3f807ddd84ccc3ec99ef2f9ce1e1cf0634042144de2",
+  "afm.vocab": "41dca995e39365878a7c2ad18f1ca9bd6940a3bc1693b1dda75428bac625cba1",
+  "parity": {
+    "train": {
+      "identical_documents": 3430,
+      "identical_token_ids_excluding_bos_eos": 1711738
+    },
+    "val": {
+      "identical_documents": 735,
+      "identical_token_ids_excluding_bos_eos": 355395
+    },
+    "test": {
+      "identical_documents": 735,
+      "identical_token_ids_excluding_bos_eos": 368571
+    }
+  }
+}

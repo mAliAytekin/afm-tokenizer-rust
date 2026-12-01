@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "parquet_sha256": "a58925b89509467ff8b0b12a75c02d72db2405bda1a5195721a671db95330ded",
+  "classes": [
+    "siyaset",
+    "dunya",
+    "ekonomi",
+    "kultur",
+    "saglik",
+    "spor",
+    "teknoloji"
+  ],
+  "train": {
+    "rows": 3430,
+    "sha256": "69f25a1d4d782c07a9c4b70b9b85a6806e06de140c7d553c4c8622eb7d0cc490"
+  },
+  "val": {
+    "rows": 735,
+    "sha256": "88c1a410b4275c6c1fc8e4f5e25aa2101fa3800180323da62dcce2f4c8465820"
+  },
+  "test": {
+    "rows": 735,
+    "sha256": "d8687193b4c2a926ecb2f70cea85e0078da99232a5a3838bfa056022c1f78bf6"
+  }
+}

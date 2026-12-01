@@ -1,0 +1,20 @@
+{
+  "machine": "Apple M3 Max",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.2",
+  "torch": "2.7.0",
+  "python_sentencepiece": "0.2.2",
+  "sentencepiece_trainer": "sentencepiece 0.2.2",
+  "sklearn": "1.6.1",
+  "numpy": "2.2.6",
+  "pyarrow": "25.0.1",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "precision": "float32",
+  "seed": 42,
+  "sha256": {
+    "AdaptiveFreqMorph_Tokenizer_v8 (1).ipynb": "471195448d31deef1a3682ea90440c0a26dcf9640dfdb1c3eab902a88cfe9be2",
+    "Türkçe için Frekans ve Morfolojik Kurallara Dayalı Optimize Edilmiş Tokenizasyon Yöntemi.pdf": "bfec3eafe58f93cd6939fb02a23d6fb7110a357970f892b043306b8e50649406",
+    "afm.model": "412fedf23e85a749ac483faf17f391b6e2b4492d97507fcf73bcb2adfb4fff36",
+    "suffixes.txt": "bb72cc3a7e4d92fd90f637506662ec27c081f0345a4205f8761f44033c89e699"
+  }
+}

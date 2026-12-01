@@ -1,0 +1,312 @@
+[
+  {
+    "text": "afyonkarahisarlılaştıramadıklarımızdanmışsınızcasına",
+    "pieces": [
+      "▁af",
+      "yon",
+      "k",
+      "ara",
+      "hi",
+      "s",
+      "arlı",
+      "laş",
+      "tıra",
+      "mad",
+      "ık",
+      "ları",
+      "mı",
+      "z",
+      "dan",
+      "mış",
+      "sını",
+      "z",
+      "ca",
+      "s",
+      "ına"
+    ],
+    "matched_suffixes": [
+      "s",
+      "laş",
+      "ları",
+      "z",
+      "dan",
+      "mış",
+      "z",
+      "ca",
+      "s"
+    ]
+  },
+  {
+    "text": "muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine",
+    "pieces": [
+      "▁mu",
+      "va",
+      "f",
+      "fak",
+      "iyet",
+      "siz",
+      "leş",
+      "t",
+      "iri",
+      "c",
+      "ileş",
+      "tir",
+      "iv",
+      "er",
+      "eme",
+      "yebil",
+      "e",
+      "cek",
+      "leri",
+      "mi",
+      "z",
+      "den",
+      "miş",
+      "sin",
+      "iz",
+      "ce",
+      "sine"
+    ],
+    "matched_suffixes": [
+      "siz",
+      "leş",
+      "tir",
+      "er",
+      "leri",
+      "z",
+      "den",
+      "miş",
+      "iz",
+      "ce"
+    ]
+  },
+  {
+    "text": "elektroensefalografi",
+    "pieces": [
+      "▁elektro",
+      "en",
+      "se",
+      "fal",
+      "ografi"
+    ],
+    "matched_suffixes": [
+      "en",
+      "se"
+    ]
+  },
+  {
+    "text": "vurdumduymazlığımızla",
+    "pieces": [
+      "▁vur",
+      "dum",
+      "du",
+      "y",
+      "maz",
+      "lığı",
+      "mı",
+      "z",
+      "la"
+    ],
+    "matched_suffixes": [
+      "dum",
+      "du",
+      "y",
+      "z",
+      "la"
+    ]
+  },
+  {
+    "text": "şehirlerarası vurdumduymazlığımızla",
+    "pieces": [
+      "▁şehir",
+      "ler",
+      "arası",
+      "▁vur",
+      "dum",
+      "du",
+      "y",
+      "maz",
+      "lığı",
+      "mı",
+      "z",
+      "la"
+    ],
+    "matched_suffixes": [
+      "ler",
+      "dum",
+      "du",
+      "y",
+      "z",
+      "la"
+    ]
+  },
+  {
+    "text": "gelenekselleştirilemeyenlerden",
+    "pieces": [
+      "▁gelenek",
+      "sel",
+      "leş",
+      "tir",
+      "il",
+      "eme",
+      "yen",
+      "ler",
+      "den"
+    ],
+    "matched_suffixes": [
+      "sel",
+      "leş",
+      "tir",
+      "ler",
+      "den"
+    ]
+  },
+  {
+    "text": "kahramanmaraşlılaşamayanlardan",
+    "pieces": [
+      "▁kahraman",
+      "mar",
+      "aş",
+      "lı",
+      "laşa",
+      "ma",
+      "yan",
+      "lar",
+      "dan"
+    ],
+    "matched_suffixes": [
+      "lı",
+      "ma",
+      "lar",
+      "dan"
+    ]
+  },
+  {
+    "text": "küreselleşebileceklerimizden",
+    "pieces": [
+      "▁küre",
+      "sel",
+      "leş",
+      "ebil",
+      "e",
+      "cek",
+      "leri",
+      "mi",
+      "z",
+      "den"
+    ],
+    "matched_suffixes": [
+      "sel",
+      "leş",
+      "leri",
+      "z",
+      "den"
+    ]
+  },
+  {
+    "text": "parlamenterleşemeyenlerden",
+    "pieces": [
+      "▁parlamen",
+      "ter",
+      "leş",
+      "eme",
+      "yen",
+      "ler",
+      "den"
+    ],
+    "matched_suffixes": [
+      "leş",
+      "ler",
+      "den"
+    ]
+  },
+  {
+    "text": "değerlendirmelerinizden",
+    "pieces": [
+      "▁değerlen",
+      "dir",
+      "mel",
+      "er",
+      "in",
+      "iz",
+      "den"
+    ],
+    "matched_suffixes": [
+      "dir",
+      "er",
+      "in",
+      "iz",
+      "den"
+    ]
+  },
+  {
+    "text": "merhabalaştıklarımızdanmışlar",
+    "pieces": [
+      "▁merhaba",
+      "laş",
+      "tık",
+      "ları",
+      "mı",
+      "z",
+      "dan",
+      "mış",
+      "lar"
+    ],
+    "matched_suffixes": [
+      "laş",
+      "tık",
+      "ları",
+      "z",
+      "dan",
+      "mış",
+      "lar"
+    ]
+  },
+  {
+    "text": "mücadele",
+    "pieces": [
+      "▁mücadele"
+    ],
+    "matched_suffixes": []
+  },
+  {
+    "text": "türkiye büyük millet meclisi",
+    "pieces": [
+      "▁türkiye",
+      "▁büyük",
+      "▁millet",
+      "▁mec",
+      "li",
+      "si"
+    ],
+    "matched_suffixes": [
+      "li",
+      "si"
+    ]
+  },
+  {
+    "text": "ankara otogarındaki yangın",
+    "pieces": [
+      "▁ankara",
+      "▁oto",
+      "gar",
+      "ındaki",
+      "▁yang",
+      "ın"
+    ],
+    "matched_suffixes": [
+      "ın"
+    ]
+  },
+  {
+    "text": "talih kuşu olmayan depresyon",
+    "pieces": [
+      "▁talih",
+      "▁kuşu",
+      "▁olmayan",
+      "▁depre",
+      "syon"
+    ],
+    "matched_suffixes": []
+  }
+]

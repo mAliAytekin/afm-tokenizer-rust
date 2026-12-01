@@ -1,0 +1,5 @@
+sentencepiece==0.2.2
+# TTC4900 split and verification
+pyarrow==25.0.1
+scikit-learn==1.6.1
+numpy==2.2.6

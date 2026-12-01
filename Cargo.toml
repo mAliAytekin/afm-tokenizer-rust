@@ -1,0 +1,19 @@
+[package]
+name = "afm-tokenizer"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+classifier = ["dep:tch"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+unicode-general-category = "0.6"
+sentencepiece-rs = "0.2.2"
+tch = { version = "0.20", optional = true }
+
+[[bin]]
+name = "classify"
+path = "src/bin/classify.rs"
+required-features = ["classifier"]
